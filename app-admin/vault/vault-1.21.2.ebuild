@@ -10,7 +10,7 @@ HOMEPAGE="https://vaultproject.io/"
 
 SRC_URI="
   https://github.com/hashicorp/vault/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz
-  https://files.adjust.com/${P}-deps.tar.xz -> ${P}-deps.tar.xz
+  https://files.adjust.com/${P}-deps.tar.gz -> ${P}-deps.tar.gz
 "
 
 LICENSE="BUSL-1.1 MPL-2.0"
