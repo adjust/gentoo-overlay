@@ -1,0 +1,11 @@
+--- a/src/include/pg_config_manual.h	2026-11-09 20:16:32.000000000 +0000
++++ b/src/include/pg_config_manual.h	2026-12-10 13:31:07.048515139 +0000
+@@ -49,7 +49,7 @@
+  *
+  * Changing this requires an initdb.
+  */
+-#define INDEX_MAX_KEYS		32
++#define INDEX_MAX_KEYS		64
+
+ /*
+  * Maximum number of columns in a partition key
